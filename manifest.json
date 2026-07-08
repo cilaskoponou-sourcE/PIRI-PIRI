@@ -1,0 +1,20 @@
+{
+  "name": "KALAN - Gestion Scolaire CM1-CM2",
+  "short_name": "KALAN",
+  "description": "Application de gestion scolaire hors-ligne pour les enseignants du CM1 et du CM2 au Togo — inscriptions, notes, moyennes, bulletins. Made in Togo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "kalan-edutogo",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0f173a",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
